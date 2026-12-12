@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10191c">
+    <title>LANTERN LABYRINTH — 3 timed mazes · fog mapping · keys &amp; traps · shifting gates · click-to-route</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="game" width="1280" height="900" aria-label="Lantern Labyrinth maze game. Use WASD or arrow keys to move, click explored tiles to find a route, collect every key, then reach the beacon."></canvas>
+      <p id="announcer" class="screen-reader-only" aria-live="polite"></p>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
